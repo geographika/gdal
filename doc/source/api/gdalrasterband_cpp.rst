@@ -58,6 +58,12 @@ GDALMaskValueRange enumeration
 .. doxygenenum:: GDALMaskValueRange
    :project: api
 
+GDALSuggestedBlockAccessPattern type
+------------------------------------
+
+.. doxygentypedef:: GDALSuggestedBlockAccessPattern
+   :project: api
+
 GDALRasterBlock class
 ---------------------
 

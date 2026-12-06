@@ -198,6 +198,7 @@ nitpick_ignore = [
     ("cpp:identifier", "GDALPluginDriverProxy"),
     ("cpp:identifier", "GUInt64VarArg"),
     ("cpp:identifier", "Iterator"),
+    ("cpp:identifier", "OGRFeatureUniquePtrDeleter"),
     ("cpp:identifier", "OGRPointIterator"),
     ("cpp:identifier", "Private"),
     ("cpp:identifier", "TemporaryUnsealer"),
@@ -220,10 +221,8 @@ nitpick_ignore = [
     ("cpp:identifier", "gdal"),  # gdal C++ namespace
     ("cpp:identifier", "GDALComputedRasterBand"),
     ("cpp:identifier", "GDALSubdatasetInfo"),
-    ("cpp:identifier", "GDALSuggestedBlockAccessPattern"),
     ("cpp:identifier", "GNMGFID"),
     ("cpp:identifier", "GNM_EDGE_DIR_BOTH"),
-    ("cpp:identifier", "OGRFeatureUniquePtr"),
     ("cpp:identifier", "OGRSpatialReferenceRefCountedPtr"),
     ("cpp:identifier", "OGRStyleParamId"),
     ("cpp:identifier", "OGRStyleValue"),

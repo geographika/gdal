@@ -21,6 +21,12 @@ OGRFeature class
    :project: api
    :members:
 
+OGRFeatureUniquePtr type
+------------------------
+
+.. doxygentypedef:: OGRFeatureUniquePtr
+   :project: api
+
 OGRFeatureDefn class
 --------------------
 

@@ -44,6 +44,7 @@ API
        gdal_raster_cpp
        gdalmajorobject_cpp
        gdaldriver_cpp
+       gdalsubdatasetinfo_cpp
        gdaldataset_cpp
        gdalrasterband_cpp
        gdalcolortable_cpp

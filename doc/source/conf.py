@@ -220,7 +220,6 @@ nitpick_ignore = [
     # TODO: To examine (ignoring might be the best option sometimes)
     ("cpp:identifier", "gdal"),  # gdal C++ namespace
     ("cpp:identifier", "GDALComputedRasterBand"),
-    ("cpp:identifier", "GDALSubdatasetInfo"),
     ("cpp:identifier", "GNMGFID"),
     ("cpp:identifier", "GNM_EDGE_DIR_BOTH"),
     ("cpp:identifier", "OGRSpatialReferenceRefCountedPtr"),
@@ -344,7 +343,6 @@ nitpick_ignore_regex = [
     (".*", "classVSISparseFileHandle"),
     (".*", "classVSISubFileHandle"),
     (".*", "classVSIUploadOnCloseHandle"),
-    (".*", "structGDALSubdatasetInfo"),
 ]
 
 # -- Options for HTML output -------------------------------------------------

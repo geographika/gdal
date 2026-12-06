@@ -217,9 +217,6 @@ nitpick_ignore = [
     # Python related
     ("py:class", "optional"),
     # TODO: To examine (ignoring might be the best option sometimes)
-    ("c:enumerator", "OAMS_TRADITIONAL_GIS_ORDER"),
-    ("c:enumerator", "OAMS_AUTHORITY_COMPLIANT"),
-    ("c:enumerator", "OAMS_CUSTOM"),
     ("cpp:identifier", "gdal"),  # gdal C++ namespace
     ("cpp:identifier", "GDALAsyncReader"),
     ("cpp:identifier", "GDALComputedRasterBand"),

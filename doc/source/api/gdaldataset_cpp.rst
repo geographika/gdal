@@ -16,6 +16,7 @@ Include files
 - :source_file:`gcore/gdal_openinfo.h`
 - :source_file:`gcore/gdal_geotransform.h`
 - :source_file:`gcore/gdal_relationship.h`
+- :source_file:`gcore/gdal_asyncreader.h`
 
 GDALDataset class
 -----------------
@@ -42,6 +43,13 @@ GDALRelationship class
 ----------------------
 
 .. doxygenclass:: GDALRelationship
+   :project: api
+   :members:
+
+GDALAsyncReader class
+---------------------
+
+.. doxygenclass:: GDALAsyncReader
    :project: api
    :members:
 

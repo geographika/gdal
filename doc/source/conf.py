@@ -218,7 +218,6 @@ nitpick_ignore = [
     ("py:class", "optional"),
     # TODO: To examine (ignoring might be the best option sometimes)
     ("cpp:identifier", "gdal"),  # gdal C++ namespace
-    ("cpp:identifier", "GDALAsyncReader"),
     ("cpp:identifier", "GDALComputedRasterBand"),
     ("cpp:identifier", "GDALSubdatasetInfo"),
     ("cpp:identifier", "GDALSuggestedBlockAccessPattern"),
@@ -299,11 +298,11 @@ nitpick_ignore_regex = [
     (".*", "classGeoTransformCoordinateTransformation"),
     (".*", "classGDALApplyVSGDataset"),
     (".*", "classGDALApplyVSGRasterBand"),
-    (".*", "classGDALAsyncReader_.*"),
     (".*", "classGDALColorReliefDataset"),
     (".*", "classGDALColorReliefRasterBand"),
     (".*", "classGDALComputedDataset"),
     (".*", "classGDALDatasetAlgorithm"),
+    (".*", "classGDALDefaultAsyncReader"),
     (".*", "classGDALFootprintCombinedMaskBand"),
     (".*", "classGDALFootprintMaskBand"),
     (".*", "classGDALGeneric3x3Dataset"),
@@ -341,7 +340,6 @@ nitpick_ignore_regex = [
     (".*", "classGDALIHasAttribute_.*"),
     (".*", "classOGRLayer_.*"),
     # TODO: Below could potentially be fixed
-    (".*", "classGDALAsyncReader"),
     (".*", "classGDALComputedRasterBand"),
     (".*", "classGDALMDArrayFromRasterBand_1_1MDIAsAttribute"),
     (".*", "classVSISparseFileHandle"),

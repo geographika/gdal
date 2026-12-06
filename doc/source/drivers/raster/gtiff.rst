@@ -457,8 +457,8 @@ json:ISIS3 Metadata
 
 .. versionadded:: 3.13
 
-It is possible to use :cpp:func:`GDALDataset::GetMetadataItem` to request one
-particular key in the ``json:ISIS3`` metadata domain among all the top-level
+It is possible to use :cpp:func:`GDALDataset::GetMetadataItem <GDALMajorObject::GetMetadataItem>`
+to request one particular key in the ``json:ISIS3`` metadata domain among all the top-level
 keys that would be returned by ``GDALDataset::GetMetadata("json:ISIS3")``.
 
 Nodata value

@@ -217,14 +217,19 @@ nitpick_ignore = [
     ("envvar", "CXXFLAGS"),
     # Python related
     ("py:class", "optional"),
+    # Cannot be resolved: C++ namespace, macros, or types not in the Doxygen output
+    ("cpp:identifier", "gdal"),  # C++ namespace: no namespace targets in Sphinx
+    ("cpp:identifier", "GNMGFID"),  # macro
+    ("cpp:identifier", "GNM_EDGE_DIR_BOTH"),  # macro
+    ("cpp:identifier", "OGRSpatialReferenceRefCountedPtr"),  # not in Doxygen output
+    ("cpp:identifier", "OGRStyleParamId"),  # not in Doxygen output
+    ("cpp:identifier", "OGRStyleValue"),  # not in Doxygen output
+    # TODO: C API functions referenced from Python docstrings (SWIG .i files)
+    ("cpp:func", "OGR_G_GetBoundary"),
+    ("cpp:func", "OGR_G_SymmetricDifference"),
+    ("cpp:func", "OGR_L_GetFeaturesRead"),
+    ("cpp:func", "OGR_L_GetRefCount"),
     # TODO: To examine (ignoring might be the best option sometimes)
-    ("cpp:identifier", "gdal"),  # gdal C++ namespace
-    ("cpp:identifier", "GNMGFID"),
-    ("cpp:identifier", "GNM_EDGE_DIR_BOTH"),
-    ("cpp:identifier", "OGRSpatialReferenceRefCountedPtr"),
-    ("cpp:identifier", "OGRStyleParamId"),
-    ("cpp:identifier", "OGRStyleValue"),
-    ("cpp:identifier", "string"),
     ("cpp:class", "GNMGdalNetwork"),
     ("cpp:class", "OGRStyleBrush"),
     ("cpp:class", "OGRStyleLabel"),
@@ -232,32 +237,18 @@ nitpick_ignore = [
     ("cpp:class", "OGRStyleSymbol"),
     ("cpp:class", "VRTDataset"),
     ("cpp:class", "VSIFilesystemHandler"),
-    ("cpp:func", "CPLFetchNameValue"),
     ("cpp:func", "GDALDataset::BlockBasedRasterIO"),
-    ("cpp:func", "GDALDataset::GetMetadata"),
-    ("cpp:func", "GDALDataset::GetMetadataItem"),
     ("cpp:func", "GDALDataset::ICreateLayer"),
     ("cpp:func", "GDALDataset::TryLoadXML"),
-    ("cpp:func", "GDALDriver::SetDescription"),
     ("cpp:func", "GDALRasterBand::EnablePixelTypeSignedByteWarning"),
-    ("cpp:func", "GDALRasterBand::GetMetadata"),
     ("cpp:func", "OGRGetXML_UTF8_EscapedString"),
-    ("cpp:func", "OGR_G_GetBoundary"),
-    ("cpp:func", "OGR_G_SymmetricDifference"),
-    ("cpp:func", "OGR_L_GetFeaturesRead"),
-    ("cpp:func", "OGR_L_GetRefCount"),
     ("cpp:func", "OGRLayer::ISetFeature"),
-    ("cpp:func", "OGRLayerDefn::AddFieldDefn"),
-    ("cpp:func", "OGRLayerDefn::DeleteFieldDefn"),
-    ("cpp:func", "OGRLineString::transform"),
-    ("cpp:func", "wkbFlatten"),
     ("cpp:member", "OGRLayer::m_poAttrQuery"),
     ("cpp:member", "OGRLayer::m_poFilterGeom"),
     # TODO (low priority): Below could potentially be fixed
     ("cpp:identifier", "CPLJSONObject"),
     ("cpp:identifier", "CPLHTTPFetchWriteFunc"),
     ("cpp:identifier", "CPLLockFileStruct"),
-    ("cpp:identifier", "CPL_MUTEX_RECURSIVE"),
     ("cpp:identifier", "CPLXMLTreeCloserDeleter"),
     ("cpp:identifier", "GDALMaskFunc"),
     ("cpp:identifier", "GDALRawResult"),

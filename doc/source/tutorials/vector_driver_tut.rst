@@ -52,8 +52,8 @@ following placed in the same file as the driver class.
         GetGDALDriverManager()->RegisterDriver(poDriver);
     }
 
-The :cpp:func:`GDALDriver::SetDescription` sets the name of the driver.  This name is specified
-on the commandline when creating datasources so it is generally good to keep
+The :cpp:func:`GDALDriver::SetDescription <GDALMajorObject::SetDescription>` sets the name of the driver.
+This name is specified on the commandline when creating datasources so it is generally good to keep
 it short and without any special characters or spaces.
 
 SetMetadataItem( GDAL_DCAP_VECTOR, "YES" ) is specified to indicate that the driver

@@ -530,7 +530,7 @@ The GDALDriver::CreateCopy() method call is passed through directly, so that met
 
 - If the `bStrict` flag is FALSE the driver should try to do something reasonable when it cannot exactly represent the source dataset, transforming data types on the fly, dropping georeferencing and so forth.
 - Implementing progress reporting correctly is somewhat involved. The return result of the progress function needs always to be checked for cancellation, and progress should be reported at reasonable intervals. The JPEGCreateCopy() method demonstrates good handling of the progress function.
-- Special creation options should be documented in the on-line help. If the options take the format "NAME=VALUE" the papszOptions list can be manipulated with :cpp:func:`CPLFetchNameValue` as demonstrated in the handling of the QUALITY and PROGRESSIVE flags for JPEGCreateCopy().
+- Special creation options should be documented in the on-line help. If the options take the format "NAME=VALUE" the papszOptions list can be manipulated with :cpp:func:`CSLFetchNameValue` as demonstrated in the handling of the QUALITY and PROGRESSIVE flags for JPEGCreateCopy().
 - The returned GDALDataset handle can be in ReadOnly or Update mode. Return it in Update mode if practical, otherwise in ReadOnly mode is fine.
 
 The full implementation of the CreateCopy function for JPEG (which is assigned to pfnCreateCopy in the GDALDriver object) is here.

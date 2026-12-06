@@ -1099,7 +1099,7 @@ PROJ options
       :choices: YES, NO
       :default: NO
 
-      Used by :cpp:func:`OGRLineString::transform`.
+      Used by :cpp:func:`OGRLineString::transform <OGRGeometry::transform>`.
 
       Can be set to YES to remove points that cannot be reprojected. This can for example help reproject lines that have an extremity at a pole, when the reprojection does not support coordinates at poles.
 

@@ -301,7 +301,7 @@ placeholders.
       else:
           print("no point geometry")
 
-The :cpp:func:`wkbFlatten` macro is used above to convert the type for a wkbPoint25D
+The :c:macro:`wkbFlatten` macro is used above to convert the type for a wkbPoint25D
 (a point with a z coordinate) into the base 2D geometry type code (wkbPoint).
 For each 2D geometry type there is a corresponding 2.5D type code.  The 2D
 and 2.5D geometry cases are handled by the same C++ class, so our code will

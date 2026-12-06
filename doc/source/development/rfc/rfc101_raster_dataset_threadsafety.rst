@@ -276,7 +276,7 @@ which defines several classes (internal details):
   generally forwarded to it. There are exceptions for methods like
   :cpp:func:`GDALDataset::GetSpatialRef`, :cpp:func:`GDALDataset::GetGCPSpatialRef`,
   :cpp:func:`GDALDataset::GetGCPs`, :cpp:func:`GDALDataset::GetMetadata`,
-  :cpp:func:`GDALDataset::GetMetadataItem` that return non-primitive types
+  :cpp:func:`GDALDataset::GetMetadataItem <GDALMajorObject::GetMetadataItem>` that return non-primitive types
   where the calls are forwarded to the dataset used to construct GDALThreadSafeDataset,
   with a mutex being taken around them. If the call was otherwise forwarded to
   a thread-local instance, there would be a risk of use-after-free situations
@@ -289,7 +289,8 @@ which defines several classes (internal details):
   on the GDALThreadSafeDataset instance to get a thread-local dataset, fetches
   the appropriate thread-local band and generally forwards its the method call.
   There are exceptions for methods like
-  :cpp:func:`GDALRasterBand::GetUnitType`, :cpp:func:`GDALRasterBand::GetMetadata`,
+  :cpp:func:`GDALRasterBand::GetUnitType`,
+  :cpp:func:`GDALRasterBand::GetMetadata <GDALMajorObject::GetMetadata>`,
   :cpp:func:`GDALRasterBand::GetMetadataItem` that return non-primitive types where
   the calls are forwarded to the band used to construct GDALThreadSafeRasterBand,
   with a mutex being taken around them, and the returned value being .

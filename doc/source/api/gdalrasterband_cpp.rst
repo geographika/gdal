@@ -9,10 +9,11 @@
 GDALRasterBand C++ API
 ================================================================================
 
-Include file
-------------
+Include files
+-------------
 
-:source_file:`gcore/gdal_rasterband.h`
+- :source_file:`gcore/gdal_rasterband.h`
+- :source_file:`gcore/gdal_computedrasterband.h`
 
 GDALRasterBand class
 --------------------
@@ -21,6 +22,13 @@ GDALRasterBand class
    :project: api
    :members:
    :protected-members:
+
+GDALComputedRasterBand class
+----------------------------
+
+.. doxygenclass:: GDALComputedRasterBand
+   :project: api
+   :members:
 
 GDALRasterBand related functions
 --------------------------------
